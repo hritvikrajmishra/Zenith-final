@@ -1,0 +1,934 @@
+{
+  "user": {
+    "name": "Shubham Tiwari",
+    "email": "kavya.nair@zenithbank.com",
+    "phone": "+91 98765 43210",
+    "address": "12, Outer Ring Road, Indiranagar, Bengaluru, 560038",
+    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=faces",
+    "transactionPin": "1234",
+    "securitySettings": {
+      "twoFactorEnabled": true,
+      "biometricLogin": false,
+      "timeoutLimit": 5
+    },
+    "accessibility": {
+      "language": "en",
+      "fontSize": "normal",
+      "theme": "light",
+      "contrast": "normal",
+      "voiceNavigation": true
+    },
+    "achievements": {
+      "points": 450,
+      "streakDays": 14,
+      "badges": [
+        "Savings Champion",
+        "Smart Spender",
+        "Budget Master"
+      ],
+      "goals": [
+        {
+          "id": "bill_pay",
+          "title": "Pay 4 Bills",
+          "description": "Pay utility bills from dashboard",
+          "target": 4,
+          "current": 2,
+          "points": 100,
+          "claimed": false
+        },
+        {
+          "id": "transfer",
+          "title": "Complete 5 Transfers",
+          "description": "Send money to contacts",
+          "target": 5,
+          "current": 3,
+          "points": 150,
+          "claimed": false
+        },
+        {
+          "id": "fd_open",
+          "title": "FD Safe Keeper",
+          "description": "Open a Fixed Deposit plan",
+          "target": 1,
+          "current": 0,
+          "points": 200,
+          "claimed": false
+        }
+      ]
+    },
+    "trustedDevices": [
+      {
+        "id": "DEV-1",
+        "model": "iPhone 15 Pro Max",
+        "dateAdded": "2026-03-12",
+        "active": true
+      },
+      {
+        "id": "DEV-2",
+        "model": "Chrome v120 / Windows 11 (This Device)",
+        "dateAdded": "2026-06-25",
+        "active": true
+      }
+    ],
+    "biometricEnabled": {
+      "face": false,
+      "fingerprint": false
+    },
+    "dashboardLayout": [
+      "spending",
+      "health",
+      "upcoming",
+      "achievements",
+      "recharge",
+      "insights"
+    ],
+    "dashboardPriority": "default",
+    "loginHistory": [
+      {
+        "date": "2026-06-25T23:02:35.000Z",
+        "device": "Chrome v120 / Windows 11",
+        "ip": "127.0.0.1",
+        "status": "Success"
+      },
+      {
+        "date": "2026-06-24T10:14:22.000Z",
+        "device": "Chrome v120 / Windows 11",
+        "ip": "127.0.0.1",
+        "status": "Success"
+      },
+      {
+        "date": "2026-06-22T19:05:00.000Z",
+        "device": "iPhone 15 Pro Max",
+        "ip": "192.168.1.5",
+        "status": "Success"
+      }
+    ],
+    "fraudAlerts": [
+      {
+        "id": "FRD-1",
+        "date": "2026-06-24",
+        "merchant": "MockMerchant LLC",
+        "amount": 45000,
+        "status": "Blocked",
+        "action": "Declined"
+      }
+    ]
+  },
+  "accounts": {
+    "savings": {
+      "accountNumber": "9876 5432 1098",
+      "routingNumber": "ZENI0000109",
+      "balance": 2131118.29,
+      "availableBalance": 1908898.09
+    },
+    "current": {
+      "accountNumber": "8765 4321 0987",
+      "routingNumber": "ZENI0000109",
+      "balance": 145000,
+      "availableBalance": 145000
+    }
+  },
+  "monthlyIncome": 195000,
+  "monthlyExpenses": 141182.01,
+  "creditCard": {
+    "cardNumber": "4312 8890 5433 4567",
+    "cardHolder": "KAVYA NAIR",
+    "expiry": "09/30",
+    "cvv": "258",
+    "frozen": false,
+    "availableLimit": 145230,
+    "totalLimit": 200000,
+    "limits": {
+      "online": 75000,
+      "offline": 25000,
+      "contactless": 15000
+    }
+  },
+  "spendingBreakdown": [
+    {
+      "category": "Food & Dining",
+      "percentage": 15,
+      "amount": 19212,
+      "color": "#FF5E8E"
+    },
+    {
+      "category": "Housing",
+      "percentage": 52,
+      "amount": 67621.01,
+      "color": "#7B61FF"
+    },
+    {
+      "category": "Transport",
+      "percentage": 9,
+      "amount": 12300,
+      "color": "#3B82F6"
+    },
+    {
+      "category": "Shopping",
+      "percentage": 8,
+      "amount": 10761,
+      "color": "#10B981"
+    },
+    {
+      "category": "Bills & Utilities",
+      "percentage": 6,
+      "amount": 8450,
+      "color": "#F59E0B"
+    },
+    {
+      "category": "Others",
+      "percentage": 10,
+      "amount": 12700,
+      "color": "#6B7280"
+    }
+  ],
+  "financialHealthScore": {
+    "score": 790,
+    "creditUtilization": "Good",
+    "paymentHistory": "100%",
+    "derogatoryMarks": "Excellent",
+    "ageOfCredit": "Good",
+    "aiScore": 85
+  },
+  "upcomingPayments": [
+    {
+      "id": 1,
+      "type": "credit_card",
+      "title": "Credit Card Bill",
+      "dueDays": 3,
+      "amount": 8750,
+      "paid": true
+    },
+    {
+      "id": 2,
+      "type": "mobile",
+      "title": "Mobile Bill",
+      "dueDays": 5,
+      "amount": 589,
+      "paid": true
+    },
+    {
+      "id": 3,
+      "type": "internet",
+      "title": "Internet Bill",
+      "dueDays": 7,
+      "amount": 799,
+      "paid": true
+    }
+  ],
+  "offers": [
+    {
+      "id": 1,
+      "title": "10% Cashback on Flight Bookings",
+      "subtitle": "Using Zenith Credit Card",
+      "link": "Book Now",
+      "badge": "Travel",
+      "code": "ZENFLIGHT10",
+      "reward": "Up to ₹1,500 cashback"
+    },
+    {
+      "id": 2,
+      "title": "Zero Processing Fee on Personal Loan",
+      "subtitle": "Limited Time Offer",
+      "link": "Apply Now",
+      "badge": "Loans",
+      "code": "ZENLOAN0",
+      "reward": "Saves up to ₹5,000"
+    },
+    {
+      "id": 3,
+      "title": "Up to 7.5% p.a. on Fixed Deposits",
+      "subtitle": "Secure your future",
+      "link": "Invest Now",
+      "badge": "Investments",
+      "code": "ZENFD75",
+      "reward": "High yield guaranteed"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TXN51846",
+      "date": "2026-06-25T20:39:40.900Z",
+      "merchant": "Rahul Sharma",
+      "description": "Transfer to A/C: 5590",
+      "amount": 5000,
+      "type": "debit",
+      "category": "Others",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN58790",
+      "date": "2026-06-25T18:43:49.622Z",
+      "merchant": "Zenith Loans Dept",
+      "description": "Personal Loan EMI Payment",
+      "amount": 25291.01,
+      "type": "debit",
+      "category": "Housing",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN73855",
+      "date": "2026-06-25T18:42:19.301Z",
+      "merchant": "Aarav Gupta",
+      "description": "Transfer to A/C: 0019",
+      "amount": 1,
+      "type": "debit",
+      "category": "Shopping",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN65672",
+      "date": "2026-06-25T18:39:29.547Z",
+      "merchant": "asmit",
+      "description": "Transfer to A/C: 5677",
+      "amount": 1,
+      "type": "debit",
+      "category": "Food & Dining",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN39188",
+      "date": "2026-06-25T18:07:57.227Z",
+      "merchant": "Zenith Loan Disbursal",
+      "description": "Credited Personal Loan Principal",
+      "amount": 1500000,
+      "type": "credit",
+      "category": "Income",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN24907",
+      "date": "2026-06-25T18:07:51.428Z",
+      "merchant": "Zenith Loans Dept",
+      "description": "Car Loan EMI Payment",
+      "amount": 15400,
+      "type": "debit",
+      "category": "Housing",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN13353",
+      "date": "2026-06-25T18:07:47.085Z",
+      "merchant": "Zenith Loans Dept",
+      "description": "Personal Loan EMI Payment",
+      "amount": 8500,
+      "type": "debit",
+      "category": "Housing",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN53837",
+      "date": "2026-06-25T17:59:43.317Z",
+      "merchant": "Zenith Fixed Deposit",
+      "description": "Opened FD Plan (Maturity: ₹53,750)",
+      "amount": 50000,
+      "type": "debit",
+      "category": "Others",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN34920",
+      "date": "2026-06-25T17:59:29.948Z",
+      "merchant": "Investments: Buy ZENITH",
+      "description": "Bought 200 shares of ZENITH",
+      "amount": 37000,
+      "type": "debit",
+      "category": "Shopping",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN34008",
+      "date": "2026-06-25T17:55:23.479Z",
+      "merchant": "ASsmit",
+      "description": "Transfer to A/C: 7890",
+      "amount": 1,
+      "type": "debit",
+      "category": "Food & Dining",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN22708",
+      "date": "2026-06-25T17:45:10.971Z",
+      "merchant": "Internet Bill",
+      "description": "Paid Bill: Internet Bill",
+      "amount": 799,
+      "type": "debit",
+      "category": "Bills & Utilities",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN63760",
+      "date": "2026-06-25T17:44:14.885Z",
+      "merchant": "Mobile Bill",
+      "description": "Paid Bill: Mobile Bill",
+      "amount": 589,
+      "type": "debit",
+      "category": "Bills & Utilities",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN29859",
+      "date": "2026-06-25T17:44:02.262Z",
+      "merchant": "Credit Card Bill",
+      "description": "Paid Bill: Credit Card Bill",
+      "amount": 8750,
+      "type": "debit",
+      "category": "Bills & Utilities",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10001",
+      "date": "2026-06-24T18:32:00Z",
+      "merchant": "Zomato India",
+      "description": "Food Delivery",
+      "amount": 1250,
+      "type": "debit",
+      "category": "Food & Dining",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10002",
+      "date": "2026-06-24T12:15:00Z",
+      "merchant": "Uber India",
+      "description": "Ride Share",
+      "amount": 450,
+      "type": "debit",
+      "category": "Transport",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10003",
+      "date": "2026-06-23T20:45:00Z",
+      "merchant": "Netflix India",
+      "description": "Subscription Plan",
+      "amount": 799,
+      "type": "debit",
+      "category": "Bills & Utilities",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10004",
+      "date": "2026-06-23T10:00:00Z",
+      "merchant": "Salary Zenith Inc",
+      "description": "Monthly Corporate Payout",
+      "amount": 195000,
+      "type": "credit",
+      "category": "Income",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10005",
+      "date": "2026-06-22T15:30:00Z",
+      "merchant": "Amazon India",
+      "description": "Ergonomic Office Chair",
+      "amount": 8499,
+      "type": "debit",
+      "category": "Shopping",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10006",
+      "date": "2026-06-22T09:10:00Z",
+      "merchant": "Starbucks Coffee",
+      "description": "Morning Brew",
+      "amount": 380,
+      "type": "debit",
+      "category": "Food & Dining",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10007",
+      "date": "2026-06-21T11:20:00Z",
+      "merchant": "Decathlon Sports",
+      "description": "Running Shoes",
+      "amount": 2261,
+      "type": "debit",
+      "category": "Shopping",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10008",
+      "date": "2026-06-20T21:00:00Z",
+      "merchant": "Airtel Broadband",
+      "description": "Wifi Bill Payment",
+      "amount": 999,
+      "type": "debit",
+      "category": "Bills & Utilities",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10009",
+      "date": "2026-06-20T17:40:00Z",
+      "merchant": "Shell Fuel Station",
+      "description": "Petrol Top-up",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Transport",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10010",
+      "date": "2026-06-19T14:15:00Z",
+      "merchant": "Bescom Power",
+      "description": "Electricity Bill",
+      "amount": 1540,
+      "type": "debit",
+      "category": "Bills & Utilities",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10011",
+      "date": "2026-06-18T10:00:00Z",
+      "merchant": "Landlord Rent",
+      "description": "Monthly Apartment Rental",
+      "amount": 18430,
+      "type": "debit",
+      "category": "Housing",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10012",
+      "date": "2026-06-17T16:20:00Z",
+      "merchant": "Swiggy Instamart",
+      "description": "Weekly Groceries",
+      "amount": 3450,
+      "type": "debit",
+      "category": "Food & Dining",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10013",
+      "date": "2026-06-16T13:00:00Z",
+      "merchant": "H&M Apparel",
+      "description": "Summer Jackets",
+      "amount": 4500,
+      "type": "debit",
+      "category": "Shopping",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10014",
+      "date": "2026-06-15T09:00:00Z",
+      "merchant": "Interest Credit",
+      "description": "Savings Account Interest",
+      "amount": 1250.3,
+      "type": "credit",
+      "category": "Income",
+      "status": "Completed"
+    },
+    {
+      "id": "TXN10015",
+      "date": "2026-06-14T19:50:00Z",
+      "merchant": "BookMyShow",
+      "description": "Movie Tickets",
+      "amount": 920,
+      "type": "debit",
+      "category": "Others",
+      "status": "Completed"
+    }
+  ],
+  "budgets": [
+    {
+      "category": "Food & Dining",
+      "spent": 19210,
+      "limit": 25000
+    },
+    {
+      "category": "Housing",
+      "spent": 18430,
+      "limit": 20000
+    },
+    {
+      "category": "Transport",
+      "spent": 12300,
+      "limit": 15000
+    },
+    {
+      "category": "Shopping",
+      "spent": 10760,
+      "limit": 12000
+    },
+    {
+      "category": "Bills & Utilities",
+      "spent": 8450,
+      "limit": 10000
+    },
+    {
+      "category": "Others",
+      "spent": 7700,
+      "limit": 10000
+    }
+  ],
+  "loans": [
+    {
+      "id": 1,
+      "type": "Personal Loan",
+      "amount": 300000,
+      "remaining": 120000,
+      "nextDueDate": "2026-07-05",
+      "monthlyEMI": 8500,
+      "tenureMonths": 36,
+      "paidMonths": 24,
+      "rate": 10.5
+    },
+    {
+      "id": 2,
+      "type": "Car Loan",
+      "amount": 800000,
+      "remaining": 650000,
+      "nextDueDate": "2026-07-10",
+      "monthlyEMI": 15400,
+      "tenureMonths": 60,
+      "paidMonths": 12,
+      "rate": 8.75
+    },
+    {
+      "id": 3,
+      "type": "Personal Loan",
+      "amount": 1500000,
+      "remaining": 1500000,
+      "nextDueDate": "2026-07-25",
+      "monthlyEMI": 25291.01,
+      "tenureMonths": 84,
+      "paidMonths": 0,
+      "rate": 10.5
+    }
+  ],
+  "insurance": [
+    {
+      "id": 1,
+      "type": "Health Insurance",
+      "provider": "Zenith Care Plan",
+      "premium": 1200,
+      "coverage": 500000,
+      "status": "Active",
+      "number": "INS-HLTH-902341"
+    },
+    {
+      "id": 2,
+      "type": "Car Insurance",
+      "provider": "Zenith Auto Safe",
+      "premium": 850,
+      "coverage": 300000,
+      "status": "Active",
+      "number": "INS-AUTO-783229"
+    }
+  ],
+  "investments": {
+    "summary": {
+      "stocks": 162000,
+      "mutualFunds": 82000,
+      "gold": 45000,
+      "fixedDeposits": 200000
+    },
+    "holdings": [
+      {
+        "symbol": "ZENITH",
+        "name": "Zenith Bancorp",
+        "shares": 350,
+        "avgPrice": 170,
+        "currentPrice": 185,
+        "type": "stock"
+      },
+      {
+        "symbol": "TCS",
+        "name": "Tata Consultancy Services",
+        "shares": 12,
+        "avgPrice": 3200,
+        "currentPrice": 3450,
+        "type": "stock"
+      },
+      {
+        "symbol": "RELIANCE",
+        "name": "Reliance Industries",
+        "shares": 20,
+        "avgPrice": 2200,
+        "currentPrice": 2450,
+        "type": "stock"
+      }
+    ],
+    "fixedDeposits": [
+      {
+        "id": 1,
+        "amount": 150000,
+        "interestRate": 7.5,
+        "termMonths": 12,
+        "startDate": "2025-10-10",
+        "maturityAmount": 161250,
+        "autoRenew": true
+      },
+      {
+        "id": 2,
+        "amount": 50000,
+        "interestRate": 7.5,
+        "termMonths": 12,
+        "startDate": "2026-06-25",
+        "maturityAmount": 53750,
+        "autoRenew": true
+      }
+    ]
+  },
+  "auditLogs": [
+    {
+      "id": "SEC-1782419980900-660",
+      "timestamp": "2026-06-25T20:39:40.900Z",
+      "action": "Fund Transfer Executed",
+      "details": "Transferred ₹5,000 to Rahul Sharma (A/C: 9823 4112 5590)",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417206505-128",
+      "timestamp": "2026-06-25T19:53:26.505Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=en, fontSize=normal",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417203870-729",
+      "timestamp": "2026-06-25T19:53:23.870Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=en, fontSize=normal",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417202302-111",
+      "timestamp": "2026-06-25T19:53:22.302Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=en, fontSize=normal",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417190382-678",
+      "timestamp": "2026-06-25T19:53:10.382Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=en, fontSize=normal",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417187636-52",
+      "timestamp": "2026-06-25T19:53:07.637Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=en, fontSize=normal",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417185196-950",
+      "timestamp": "2026-06-25T19:53:05.196Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=en, fontSize=large",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417179523-370",
+      "timestamp": "2026-06-25T19:52:59.523Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=en, fontSize=medium",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782417177335-330",
+      "timestamp": "2026-06-25T19:52:57.335Z",
+      "action": "Accessibility Configured",
+      "details": "Updated accessibility options: language=hi, fontSize=medium",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782413029622-267",
+      "timestamp": "2026-06-25T18:43:49.622Z",
+      "action": "Fund Transfer Executed",
+      "details": "Transferred ₹25,291.01 to Zenith Loans Dept (A/C: LOAN-PAY-3)",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782412939301-836",
+      "timestamp": "2026-06-25T18:42:19.302Z",
+      "action": "Fund Transfer Executed",
+      "details": "Transferred ₹1 to Aarav Gupta (A/C: 4509 3321 0019)",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782412769547-276",
+      "timestamp": "2026-06-25T18:39:29.547Z",
+      "action": "Fund Transfer Executed",
+      "details": "Transferred ₹1 to asmit (A/C: 123445677)",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782411248845-120",
+      "timestamp": "2026-06-25T18:14:08.845Z",
+      "action": "Biometrics Toggled",
+      "details": "Fingerprint/Face login was disabled",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782411247672-971",
+      "timestamp": "2026-06-25T18:14:07.672Z",
+      "action": "Biometrics Toggled",
+      "details": "Fingerprint/Face login was enabled",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782411119911-342",
+      "timestamp": "2026-06-25T18:11:59.911Z",
+      "action": "Transaction PIN Modified",
+      "details": "User successfully modified their transaction execution PIN",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782411003827-814",
+      "timestamp": "2026-06-25T18:10:03.827Z",
+      "action": "Profile Updated",
+      "details": "User modified their personal contact profile settings",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782411002368-144",
+      "timestamp": "2026-06-25T18:10:02.368Z",
+      "action": "Profile Updated",
+      "details": "User modified their personal contact profile settings",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782410877227-382",
+      "timestamp": "2026-06-25T18:07:57.227Z",
+      "action": "Loan Disbursed",
+      "details": "Approved and credited Personal Loan of ₹15,00,000 with EMI: ₹25,291.01",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782410871428-56",
+      "timestamp": "2026-06-25T18:07:51.428Z",
+      "action": "Fund Transfer Executed",
+      "details": "Transferred ₹15,400 to Zenith Loans Dept (A/C: LOAN-PAY-2)",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782410867085-531",
+      "timestamp": "2026-06-25T18:07:47.085Z",
+      "action": "Fund Transfer Executed",
+      "details": "Transferred ₹8,500 to Zenith Loans Dept (A/C: LOAN-PAY-1)",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782410383317-661",
+      "timestamp": "2026-06-25T17:59:43.317Z",
+      "action": "Fixed Deposit Opened",
+      "details": "Created Fixed Deposit of ₹50,000 for 12 months at 7.5% interest",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782410369948-570",
+      "timestamp": "2026-06-25T17:59:29.948Z",
+      "action": "Asset Purchase",
+      "details": "Purchased 200 shares of ZENITH for ₹37,000",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782410123479-726",
+      "timestamp": "2026-06-25T17:55:23.479Z",
+      "action": "Fund Transfer Executed",
+      "details": "Transferred ₹1 to ASsmit (A/C: 1234567890)",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782409510971-274",
+      "timestamp": "2026-06-25T17:45:10.971Z",
+      "action": "Bill Payment Completed",
+      "details": "Paid bill \"Internet Bill\" of ₹799",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782409454885-885",
+      "timestamp": "2026-06-25T17:44:14.885Z",
+      "action": "Bill Payment Completed",
+      "details": "Paid bill \"Mobile Bill\" of ₹589",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-1782409442310-333",
+      "timestamp": "2026-06-25T17:44:02.310Z",
+      "action": "Bill Payment Completed",
+      "details": "Paid bill \"Credit Card Bill\" of ₹8,750",
+      "ip": "127.0.0.1",
+      "device": "Chrome v120 / Windows 11"
+    },
+    {
+      "id": "SEC-INIT",
+      "timestamp": "2026-06-25T10:12:29.742Z",
+      "action": "System Startup",
+      "details": "Demo database seeded successfully with default configurations",
+      "ip": "127.0.0.1",
+      "device": "System Core"
+    }
+  ],
+  "supportTickets": [
+    {
+      "id": "TKT-879",
+      "subject": "Inquire about Home Loan rates",
+      "status": "Closed",
+      "date": "2026-06-20",
+      "category": "Loans"
+    }
+  ],
+  "dailyTips": [
+    "Consolidate subscriptions to save up to ₹1,500 monthly.",
+    "Your credit utilization is 18%, which is excellent for your score.",
+    "Set aside 20% of your salary within the first 5 days of credit.",
+    "Fixed Deposit rates are currently peaked at 7.5% p.a. Invest now!"
+  ],
+  "contacts": [
+    {
+      "name": "Rahul Sharma",
+      "account": "9823 4112 5590",
+      "bank": "ICICI Bank",
+      "category": "Others"
+    },
+    {
+      "name": "Priya Patel",
+      "account": "7820 1199 4432",
+      "bank": "HDFC Bank",
+      "category": "Others"
+    },
+    {
+      "name": "Aarav Gupta",
+      "account": "4509 3321 0019",
+      "bank": "Axis Bank",
+      "category": "Shopping"
+    }
+  ],
+  "recharges": [
+    {
+      "id": 1,
+      "title": "+91 98765 43210",
+      "type": "Mobile",
+      "provider": "Jio",
+      "amount": 589,
+      "details": "Saved Jio Connection"
+    }
+  ]
+}
